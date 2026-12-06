@@ -1,8 +1,8 @@
-﻿{
+{
   "id": "ki-ring",
   "title": "Ki Ring — кольцо +1 к Ки",
   "description": "Кольцо Ци: даёт +1 к максимуму Ки монаха, пока оно надето.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "authors": [
     { "name": "LoogeZZZ", "url": "https://github.com/LoogeZZZ" }
   ],
@@ -21,6 +21,6 @@
   "license": "MIT",
   "readme": "README.md",
   "url": "https://github.com/LoogeZZZ/ki-ring",
-  "manifest": "https://github.com/LoogeZZZ/ki-ring/releases/latest/download/module.json",
-  "download": "https://github.com/LoogeZZZ/ki-ring/releases/download/v1.0.1/ki-ring.zip"
+  "manifest": "https://cdn.jsdelivr.net/gh/LoogeZZZ/ki-ring@v1.0.2/module.json",
+  "download": "https://cdn.jsdelivr.net/gh/LoogeZZZ/ki-ring@v1.0.2/ki-ring.zip"
 }
